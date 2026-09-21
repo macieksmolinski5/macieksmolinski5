@@ -1,16 +1,15 @@
-## Hi there 👋
+# Cześć, jestem Maciej! 👋
 
-<!--
-**macieksmolinski5/macieksmolinski5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Jestem aspirującym Junior Data Analyst. Łączę zrozumienie procesów biznesowych i uwarunkowań rynkowych z twardą analizą danych. Na co dzień przekuwam surowe zbiory informacji w czytelne wnioski, pomagające podejmować lepsze decyzje.
 
-Here are some ideas to get you started:
+🛠 **Moje narzędzia i technologie:**
+* **Bazy danych i języki:** SQL, Python (pandas, yfinance)
+* **Wizualizacja i BI:** Microsoft Power BI, Google Looker Studio
+* **Narzędzia biznesowe:** Zaawansowany MS Excel, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 **Wyróżnione projekty:**
+* 🌍 [European E-commerce Sales Dashboard](https://github.com/macieksmolinski5/European-E-commerce-Sales-Dashboard) - Analiza rentowności eksportu i segmentacja rynków europejskich (SQL, Power BI).
+* 📈 [Portfolio Finance Analysis](https://github.com/macieksmolinski5/portfolio-finance-analysis) - Badanie trendów giełdowych i wskaźników rynkowych (Python).
+
+📫 **Znajdź mnie w sieci:**
+* [LinkedIn](https://www.linkedin.com/in/maciej-smoli%C5%84ski-b43977359/)
